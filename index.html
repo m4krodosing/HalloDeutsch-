@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#1D1913">
+<title>Deutsch B1</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header class="hdr">
+    <div class="hdr-top">
+      <div class="brand"><span class="flag" aria-hidden="true"><i></i><i></i><i></i></span><h1 class="hdr-title">Deutsch B1</h1></div>
+      <div class="hdr-ctl">
+        <div class="seg" role="group" aria-label="Language">
+          <button type="button" data-lang="uk" aria-pressed="true">UA</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn" id="theme-btn"></button>
+      </div>
+    </div>
+    <div class="hdr-sub" id="hdr-sub"></div>
+    <div class="hdr-bar"><div class="hdr-fill" id="hdr-fill" style="width:0%"></div></div>
+    <div class="hdr-row"><span id="hdr-l">0%</span><span id="hdr-r"></span></div>
+  </header>
+  <div class="stats">
+    <div class="stat"><div class="stat-v" id="sv1" style="color:var(--ac)">0</div><div class="stat-l" id="sl1"></div></div>
+    <div class="stat"><div class="stat-v" id="sv2">0</div><div class="stat-l" id="sl2"></div></div>
+    <div class="stat"><div class="stat-v" id="sv3" style="color:var(--gr)">0%</div><div class="stat-l" id="sl3"></div></div>
+  </div>
+  <div class="due-line" id="due-line"></div>
+  <div id="unit-list"></div>
+  <div class="foot"><button id="cookie-link" type="button"></button></div>
+</div>
+
+<div id="stage" data-v="plain">
+  <div id="st-hdr" class="st-hdr2"></div>
+  <div class="st-prog" id="st-prog-bar"><div class="st-prog-fill" id="st-prog-fill" style="width:0%"></div></div>
+  <div class="st-body" id="st-body"></div>
+</div>
+
+<div class="cookie" id="cookie" role="dialog" aria-live="polite">
+  <p id="cookie-text"></p>
+  <div class="cookie-btns"><button id="cookie-no" type="button"></button><button id="cookie-yes" type="button"></button></div>
+</div>
+
+<script src="icons.js"></script>
+<script src="words.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
